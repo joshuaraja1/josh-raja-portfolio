@@ -8,6 +8,10 @@ export const profile = {
   about: 'My consulting work spans financial services, energy, and airline systems inside established engineering teams. I trace production defects, strengthen data quality, test changes, and support releases where retries, incomplete data, schema changes, and reproducible recovery matter.',
   personal: 'I earned a B.S. in Computer Information Systems and Technology from UT Dallas in May 2026. Outside work, I build practical systems across autonomous flight, agentic finance, semantic search, and risk analytics.',
   technologies: ['Python', 'Java', 'Apache Airflow', 'Kafka', 'PostgreSQL', 'Docker'],
+  codingProfiles: [
+    { name: 'LeetCode', handle: 'Rmalle', url: 'https://leetcode.com/u/Rmalle/' },
+    { name: 'HackerRank', handle: 'Joshua_Raja_654', url: 'https://www.hackerrank.com/profile/Joshua_Raja_654' },
+  ],
 }
 
 export const experience = [
