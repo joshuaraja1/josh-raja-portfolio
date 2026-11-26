@@ -93,6 +93,12 @@ export const projects = [
   {
     title: 'Polaris',
     description: 'A fixed-wing autonomy platform for a student-built aircraft, with waypoint, loiter, RTL, and geofence mission logic; MAVLink and ROS 2 telemetry; link-staleness handling; and simulation-driven fault testing.',
+    period: 'JUN 2026',
+    details: [
+      'Adapted an open-source autopilot and mission stack to the team’s airframe, validating message routing, parameters, and actuator mapping in simulation.',
+      'Sequenced waypoints, loiter, return-to-launch, and geofence transitions; companion software marks stale telemetry unavailable while onboard failsafes handle lost links.',
+      'Replayed flights with message gaps, duplicates, and clock skew to catch stale or out-of-order readings before hardware tests.',
+    ],
     stack: 'PYTHON, C++, ROS 2, MAVLINK, MAVSDK, GAZEBO, FASTAPI',
     github: 'https://github.com/joshuaraja1/Polaris',
     visual: 'polaris',
@@ -100,6 +106,12 @@ export const projects = [
   {
     title: 'FinanceIQ',
     description: 'A beginner-oriented agentic trading platform that coordinates specialized LangGraph agents, source-attributed market research, deterministic calculation and order tools, contextual retrieval, and a Deepgram voice interface.',
+    period: 'MAY 2026',
+    details: [
+      'Coordinated market-data, filings, news, analytics, risk, alerting, rebalancing, and recommendation agents as a dependency graph so later stages reuse earlier findings.',
+      'Connected live feeds and SEC filings through MCP tools, preserving the source of each finding; contextual retrieval grounds answers in the holding, filing, or chart being viewed.',
+      'Routed calculations and order placement through validated tools, added Deepgram voice interaction, and used Playwright checks and stage logs to catch unsupported claims.',
+    ],
     stack: 'PYTHON, FASTAPI, LANGGRAPH, MCP, NEXT.JS, DEEPGRAM',
     github: 'https://github.com/joshuaraja1/financeiq',
     demo: 'https://financeiq-gilt.vercel.app/demo',
@@ -109,6 +121,13 @@ export const projects = [
   {
     title: 'RideIQ',
     description: 'Semantic vehicle search across roughly 50,000 listings, combining a fine-tuned automotive encoder, pgvector retrieval, hard specification filters, explainable constraint relaxation, grounded listing Q&A, and voice search.',
+    period: 'JAN 2026',
+    details: [
+      'Parsed buyer language, searched embeddings from an automotive fine-tuned encoder, then applied exact price, drivetrain, and seating requirements before returning candidates.',
+      'Relaxed softer preferences in a declared order only when an exact match was unavailable, showing which requirements changed.',
+      'Grounded listing questions in specifications and seller descriptions with citations; typed and Deepgram voice input share the same retrieval path.',
+      'Checked ranking on hand-labeled queries and covered zero-match, constraint relaxation, and unsupported feature claims with Vitest.',
+    ],
     stack: 'PYTHON, TYPESCRIPT, NEXT.JS, SUPABASE, PGVECTOR, DEEPGRAM',
     github: 'https://github.com/joshuaraja1/HackTamu2026',
     devpost: 'https://devpost.com/software/rideiq',
@@ -117,6 +136,13 @@ export const projects = [
   {
     title: 'LandIQ',
     description: 'A land-acquisition risk platform that reconciles parcel data from more than eight sources, derives spatial risk features, tests for leakage, explains parcel-level scores, and traces every dashboard component to its source value.',
+    period: 'NOV 2024',
+    details: [
+      'Combined more than eight economic, census, FEMA, listing, valuation, and agricultural sources at parcel level, reconciling geographic keys, units, and update cadences.',
+      'Handled missing regional coverage and duplicate or orphaned parcel joins before deriving tract-specific flood, storm, and infrastructure features.',
+      'Used a feed-forward risk model and feature attribution; verified a suspected leakage feature by tracing whether its input existed at prediction time.',
+      'Built Streamlit and Plotly views that let acquisition reviewers trace each risk component back to its source value.',
+    ],
     stack: 'PYTHON, DUCKDB, PANDAS, SCIKIT-LEARN, STREAMLIT, PLOTLY',
     github: 'https://github.com/joshuaraja1/LandIQ',
     devpost: 'https://devpost.com/software/landiq',
