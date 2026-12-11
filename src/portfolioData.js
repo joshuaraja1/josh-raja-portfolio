@@ -149,3 +149,43 @@ export const projects = [
     visual: 'land',
   },
 ]
+
+export const openSourceContributions = [
+  {
+    organization: 'AMD',
+    project: 'GAIA + PACE',
+    status: 'Merged',
+    summary: 'Contributed fixes, tests, and documentation to AMD’s local AI agent and inference benchmarking projects.',
+    links: [
+      { label: 'GAIA system information', url: 'https://github.com/amd/gaia/pull/9760' },
+      { label: 'GAIA CSV and TSV handling', url: 'https://github.com/amd/gaia/pull/9350' },
+      { label: 'PACE benchmark decoding', url: 'https://github.com/amd/AMD-PACE/pull/3' },
+      { label: 'All merged GAIA PRs', url: 'https://github.com/amd/gaia/pulls?q=is%3Apr+is%3Amerged+author%3Ajoshuaraja1' },
+    ],
+  },
+  {
+    organization: 'AWS',
+    project: 'GraphRAG Toolkit',
+    status: 'Merged',
+    summary: 'Raised the lexical-graph test coverage gate to 80%, bringing the enforced threshold in line with the workflow target.',
+    links: [{ label: 'Merged PR #756', url: 'https://github.com/awslabs/graphrag-toolkit/pull/756' }],
+  },
+  {
+    organization: 'Microsoft',
+    project: 'MarkItDown',
+    status: 'Open for review',
+    summary: 'Submitted a PowerPoint conversion change that marks hidden slides in Markdown output, with regression coverage.',
+    links: [{ label: 'Open PR #3003', url: 'https://github.com/microsoft/markitdown/pull/3003' }],
+  },
+  {
+    organization: 'Optum',
+    project: 'Sourcehawk',
+    status: 'Open for review',
+    summary: 'Submitted offline remote-configuration tests, installation-documentation repairs, and a Debian CLI alias fix.',
+    links: [
+      { label: 'Tests · PR #91', url: 'https://github.com/Optum/sourcehawk/pull/91' },
+      { label: 'Docs · PR #92', url: 'https://github.com/Optum/sourcehawk/pull/92' },
+      { label: 'Packaging · PR #93', url: 'https://github.com/Optum/sourcehawk/pull/93' },
+    ],
+  },
+]

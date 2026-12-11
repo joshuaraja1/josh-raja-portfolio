@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import ParticlePortrait from './ParticlePortrait.jsx'
 import RobotGame from './RobotGame.jsx'
-import { profile, experience, projects } from './portfolioData.js'
+import { profile, experience, projects, openSourceContributions } from './portfolioData.js'
 import './App.css'
 
 function Icon({ name, size = 20 }) {
@@ -20,7 +20,7 @@ function App() {
   const [activeTab, setActiveTab] = useState(0)
   const [activeProject, setActiveProject] = useState(0)
 
-  const navigation = [['Home', 'intro'], ['About', 'about'], ['Experience', 'experience'], ['Projects', 'projects'], ['Experiments', 'experiments']]
+  const navigation = [['Home', 'intro'], ['About', 'about'], ['Experience', 'experience'], ['Projects', 'projects'], ['Open source', 'open-source'], ['Experiments', 'experiments']]
   const closeMenu = () => setMenuOpen(false)
 
   return <div className="app" id="top">
@@ -59,6 +59,16 @@ function App() {
           <div className="carousel-dots" aria-label="Choose a featured project">{projects.map((item, index) => <button type="button" key={item.title} aria-label={`Show ${item.title}`} aria-current={activeProject === index ? 'true' : undefined} onClick={() => setActiveProject(index)} />)}</div>
         </div>
         <div className="project-grid">{projects.map(item => <article className="project-card" key={item.title}><div className="project-card-top"><span className="project-period">{item.period}</span><div className="project-card-links"><a href={item.github} target="_blank" rel="noreferrer" aria-label={`${item.title} source code`} title="GitHub"><Icon name="github" /></a>{item.devpost && <a href={item.devpost} target="_blank" rel="noreferrer" aria-label={`${item.title} on Devpost`} title="Devpost"><Icon name="devpost" /></a>}</div></div><h3>{item.title}</h3><p>{item.description}</p><ul className="project-details">{item.details.map(detail => <li key={detail}>{detail}</li>)}</ul><span className="project-stack">{item.stack}</span>{item.demo && <a className="project-demo" href={item.demo} target="_blank" rel="noreferrer">{item.demoLabel ?? 'Live app'} ↗</a>}</article>)}</div>
+      </section>
+
+      <section id="open-source" className="content-section open-source-section">
+        <SectionHeading>/ open source</SectionHeading>
+        <p className="open-source-intro">Contributions to other teams’ repositories. Each link opens the pull request and shows its current review status.</p>
+        <div className="contribution-grid">{openSourceContributions.map(item => <article className="contribution-card" key={item.organization}>
+          <div className="contribution-card-top"><span>{item.organization}</span><span className={item.status === 'Merged' ? 'contribution-status merged' : 'contribution-status'}>{item.status}</span></div>
+          <h3>{item.project}</h3><p>{item.summary}</p>
+          <div className="contribution-links">{item.links.map(link => <a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label}</a>)}</div>
+        </article>)}</div>
       </section>
 
       <section id="experiments" className="content-section art-section"><SectionHeading>/ experiments</SectionHeading><p className="art-intro">Ideas that started with a question and turned into working systems.</p><div className="experiment-grid"><article><span>01 / EVIDENCE SYSTEMS</span><h3>EchoTrace</h3><p>An evidence reconstruction engine for commercial fleet incidents, bringing fragmented media into a cited timeline.</p><a href="https://github.com/joshuaraja1/EchoTrace" target="_blank" rel="noreferrer">View project ↗</a></article></div></section>

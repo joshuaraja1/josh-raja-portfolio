@@ -69,3 +69,16 @@
   .spotlight-links{margin-top:2px}
   .carousel-arrow{top:auto;bottom:11px;transform:none}
 }
+
+.open-source-intro{max-width:700px;margin:0 0 25px;color:#8892b0;font-size:19px;line-height:1.5}
+.contribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.contribution-card{display:flex;flex-direction:column;min-width:0;padding:26px;border:1px solid #233554;border-radius:10px;background:#112240}
+.contribution-card-top{display:flex;align-items:center;justify-content:space-between;gap:15px;color:#64ffda;font-size:15px;font-weight:700;letter-spacing:.04em}
+.contribution-status{border:1px solid #697c9d;border-radius:999px;padding:5px 10px;color:#a8b6d4;font-size:13px;font-weight:600;letter-spacing:0;white-space:nowrap}
+.contribution-status.merged{border-color:#64ffda;color:#64ffda}
+.contribution-card h3{margin:18px 0 8px;color:#ccd6f6;font-size:27px}
+.contribution-card p{margin:0 0 20px;color:#a8b6d4;font-size:17px;line-height:1.48}
+.contribution-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:auto}
+.contribution-links a{color:#64ffda;font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:#64ffda66;text-underline-offset:4px}
+.contribution-links a:hover{color:#ccd6f6}
+@media(max-width:600px){.contribution-grid{grid-template-columns:1fr}.contribution-card{padding:22px}}
